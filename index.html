@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amanda Namira — Portofolio</title>
+    <meta
+      name="description"
+      content="Amanda Namira — Frontend Developer. Portofolio, project, dan pengalaman kerja."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%9C%A8</text></svg>"
+    />
+
+    <!-- Tailwind CSS (utility layout) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+              body: ["Plus Jakarta Sans", "sans-serif"],
+              mono: ["Space Mono", "monospace"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- CSS eksternal (custom styling & animasi) -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="font-body">
+    <!-- ============ NAVBAR ============ -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50">
+      <nav
+        class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4"
+      >
+        <a
+          href="#beranda"
+          class="flex items-center gap-2 font-display font-semibold text-lg"
+        >
+          <span
+            class="w-9 h-9 rounded-full flex items-center justify-center text-white font-bold avatar-block"
+            >AN</span
+          >
+          Amanda<span style="color: var(--accent-2)">.</span>
+        </a>
+
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#tentang" class="nav-link">About</a>
+          <a href="#tech-stack" class="nav-link">Tech Stack</a>
+          <a href="#pendidikan" class="nav-link">Education</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#pengalaman" class="nav-link">Journey</a>
+          <a href="#kontak" class="btn btn-primary !py-2 !px-5 text-sm"
+            >Contact</a
+          >
+        </div>
+
+        <button
+          id="menu-btn"
+          class="md:hidden"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          style="color: var(--ink)"
+        >
+          <svg
+            width="26"
+            height="26"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </nav>
+
+      <div id="mobile-menu">
+        <a href="#tentang" class="nav-link block py-2">Tentang</a>
+        <a href="#tech-stack" class="nav-link block py-2">Tech Stack</a>
+        <a href="#projects" class="nav-link block py-2">Projects</a>
+        <a href="#pengalaman" class="nav-link block py-2">Pengalaman</a>
+        <a href="#kontak" class="nav-link block py-2">Kontak</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section
+        id="beranda"
+        class="relative section-pad min-h-screen flex items-center overflow-hidden"
+      >
+        <div
+          class="blob"
+          style="
+            width: 420px;
+            height: 420px;
+            background: var(--indigo-700);
+            top: 8%;
+            left: -140px;
+          "
+        ></div>
+        <div
+          class="blob"
+          style="
+            width: 340px;
+            height: 340px;
+            background: var(--blue-600);
+            bottom: 5%;
+            right: -110px;
+            animation-delay: -6s;
+          "
+        ></div>
+        <div
+          class="blob"
+          style="
+            width: 180px;
+            height: 180px;
+            background: var(--lilac);
+            top: 58%;
+            left: 22%;
+            animation-delay: -10s;
+            opacity: 0.25;
+          "
+        ></div>
+
+        <div
+          class="max-w-6xl mx-auto px-6 relative z-10 text-center md:text-left"
+        >
+          <p class="eyebrow">welcome</p>
+          <h1
+            class="font-display font-semibold text-5xl md:text-7xl leading-tight mt-3 mb-6"
+          >
+            I'm
+            <span
+              style="
+                background: linear-gradient(
+                  135deg,
+                  var(--blue-600),
+                  var(--lilac)
+                );
+                -webkit-background-clip: text;
+                background-clip: text;
+                color: transparent;
+              "
+            >
+              Amanda Namira Tsatsabil
+            </span>
+          </h1>
+
+          <div
+            class="flex flex-wrap gap-3 justify-center md:justify-start mb-6"
+          >
+            <span class="pill">Frontend Developer</span>
+            <span class="pill">UI/UX Enthusiast</span>
+            <span class="pill">Project Manager</span>
+          </div>
+
+          <p
+            class="text-lg max-w-xl mx-auto md:mx-0 mb-8"
+            style="color: var(--ink-soft)"
+          >
+            Designing intuitive interfaces, building responsive web
+            applications, and leading teams to bring projects from idea to
+            launch.
+          </p>
+
+          <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+            <a href="#projects" class="btn btn-primary">Project</a>
+            <a href="#kontak" class="btn btn-outline">Contact</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TENTANG ============ -->
+      <section
+        id="tentang"
+        class="section-pad relative"
+        style="background: var(--bg-soft)"
+      >
+        <div
+          class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center"
+        >
+          <div class="reveal">
+            <p class="eyebrow">hi</p>
+            <h2 class="font-display font-semibold text-4xl mt-3 mb-5">
+              About Me
+            </h2>
+            <p class="mb-4" style="color: var(--ink-soft)">
+              I'm an Informatics Engineering student passionate about web
+              development and crafting great digital experiences.
+            </p>
+            <p class="mb-8" style="color: var(--ink-soft)">
+              As a Front-End Developer, I build responsive web applications
+              using Vue.js and Laravel. As a UI/UX Designer, I shape interfaces
+              that are intuitive and easy to use. As a Project Manager, I
+              coordinate teams and keep projects on scope and on time.
+            </p>
+
+            <div class="flex flex-wrap gap-4">
+              <div class="pill">4+ Projects Shipped</div>
+              <div class="pill">Project Manager Experience</div>
+              <div class="pill">&#8734; UI/UX Design</div>
+            </div>
+          </div>
+
+          <div class="reveal flex justify-center">
+            <div class="relative w-64 h-64">
+              <div
+                class="blob avatar-block"
+                style="
+                  position: absolute;
+                  inset: 0;
+                  width: 100%;
+                  height: 100%;
+                  filter: none;
+                  animation: none;
+                  opacity: 1;
+                  border-radius: 32px;
+                "
+              ></div>
+              <div
+                class="absolute inset-0 flex items-center justify-center font-display font-bold text-6xl text-white"
+              >
+                AN
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TECH STACK ============ -->
+      <section id="tech-stack" class="section-pad">
+        <div class="max-w-6xl mx-auto px-6 reveal">
+          <p class="eyebrow">tech-stack</p>
+          <h2 class="font-display font-semibold text-4xl mt-3 mb-10">
+            Tech Stack & Tools
+          </h2>
+
+          <div class="mb-8">
+            <h3
+              class="font-mono text-sm uppercase tracking-wide mb-3"
+              style="color: var(--ink-faint)"
+            >
+              Language &amp; Framework
+            </h3>
+            <div class="flex flex-wrap gap-3">
+              <span class="pill">JavaScript</span>
+              <span class="pill">Vue.js</span>
+              <span class="pill">PHP</span>
+              <span class="pill">Laravel</span>
+              <span class="pill">Bootstrap</span>
+              <span class="pill">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="mb-8">
+            <h3
+              class="font-mono text-sm uppercase tracking-wide mb-3"
+              style="color: var(--ink-faint)"
+            >
+              Tools &amp; Platform
+            </h3>
+            <div class="flex flex-wrap gap-3">
+              <span class="pill">Git &amp; GitHub</span>
+              <span class="pill">MySQL</span>
+              <span class="pill">Figma</span>
+              <span class="pill">Docker</span>
+              <span class="pill">Jira</span>
+              <span class="pill">Trello</span>
+              <span class="pill">Postman</span>
+            </div>
+          </div>
+
+          <div>
+            <h3
+              class="font-mono text-sm uppercase tracking-wide mb-3"
+              style="color: var(--ink-faint)"
+            >
+              Learning
+            </h3>
+            <div class="flex flex-wrap gap-3">
+              <span class="pill">Python</span>
+              <span class="pill">React</span>
+              <span class="pill">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EDUCATION ============ -->
+      <section id="pendidikan" class="section-pad">
+        <div class="max-w-6xl mx-auto px-6">
+          <div class="reveal mb-10">
+            <p class="eyebrow">education</p>
+            <h2 class="font-display font-semibold text-4xl mt-3">
+              Academic Background
+            </h2>
+          </div>
+
+          <div class="grid md:grid-cols-[1.3fr_1fr] gap-6 mb-10">
+            <!-- Degree card -->
+            <div class="edu-card reveal">
+              <h3 class="font-display font-semibold text-xl mb-1">
+                Universitas Sebelas Maret
+              </h3>
+              <p class="text-sm mb-1" style="color: var(--accent-2)">
+                Associate Degree in Informatics Engineering
+              </p>
+              <p class="font-mono text-xs mb-6" style="color: var(--ink-faint)">
+                August 2024 — August 2027 (Expected)
+              </p>
+
+              <h4
+                class="font-mono text-xs uppercase tracking-wide mb-3"
+                style="color: var(--ink-faint)"
+              >
+                Relevant Courses
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="pill text-xs">Algorithms</span>
+                <span class="pill text-xs">OOP</span>
+                <span class="pill text-xs">Front-End Development</span>
+                <span class="pill text-xs">Back-End Development</span>
+                <span class="pill text-xs">UI/UX Design</span>
+                <span class="pill text-xs">Project Management</span>
+                <span class="pill text-xs">Cyber Security</span>
+                <span class="pill text-xs">Database Systems</span>
+                <span class="pill text-xs">Cloud Computing</span>
+              </div>
+            </div>
+
+            <!-- GPA ring card -->
+            <div
+              class="edu-card reveal flex flex-col items-center justify-center text-center"
+            >
+              <div class="gpa-ring" data-gpa="98">
+                <svg viewBox="0 0 140 140" width="150" height="150">
+                  <circle class="gpa-ring-bg" cx="70" cy="70" r="58"></circle>
+                  <circle class="gpa-ring-fg" cx="70" cy="70" r="58"></circle>
+                </svg>
+                <div class="gpa-ring-label">
+                  <span class="gpa-number">3.92</span>
+                  <span class="gpa-max">/ 4.00</span>
+                </div>
+              </div>
+              <p class="font-mono text-xs mt-4" style="color: var(--ink-faint)">
+                Current GPA
+              </p>
+            </div>
+          </div>
+
+          <!-- Certifications -->
+          <div class="reveal">
+            <h4
+              class="font-mono text-xs uppercase tracking-wide mb-4"
+              style="color: var(--ink-faint)"
+            >
+              Certifications — click to flip
+            </h4>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div
+                class="cert-card"
+                tabindex="0"
+                role="button"
+                aria-label="Flip certificate card"
+              >
+                <div class="cert-card-inner">
+                  <div class="cert-face cert-front">
+                    <h3 class="font-display font-semibold text-base">
+                      AWS Academy Graduate
+                    </h3>
+                    <p class="text-xs mt-1" style="color: var(--ink-soft)">
+                      Data Engineering — Training Badge
+                    </p>
+                    <span class="cert-hint">Tap for details</span>
+                  </div>
+                  <div class="cert-face cert-back">
+                    <p class="text-sm mb-2">Data Engineering</p>
+                    <p
+                      class="font-mono text-xs"
+                      style="color: var(--ink-faint)"
+                    >
+                      Issued: 26 June 2026
+                    </p>
+                    <p class="text-xs mt-3" style="color: var(--ink-soft)">
+                      Training badge awarded upon completion of the AWS Academy
+                      Data Engineering program.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="cert-card"
+                tabindex="0"
+                role="button"
+                aria-label="Flip certificate card"
+              >
+                <div class="cert-card-inner">
+                  <div class="cert-face cert-front">
+                    <h3 class="font-display font-semibold text-base">
+                      Dicoding
+                    </h3>
+                    <p class="text-xs mt-1" style="color: var(--ink-soft)">
+                      Back-End Development for Beginners with Python
+                    </p>
+                    <span class="cert-hint">Tap for details</span>
+                  </div>
+                  <div class="cert-face cert-back">
+                    <p class="text-sm mb-2">
+                      Back-End Development for Beginners with Python
+                    </p>
+                    <p
+                      class="font-mono text-xs"
+                      style="color: var(--ink-faint)"
+                    >
+                      Issued: 1 July 2026
+                    </p>
+                    <p class="text-xs mt-3" style="color: var(--ink-soft)">
+                      Completed Dicoding's beginner course covering Python
+                      fundamentals for back-end development.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS (dikelompokkan per tahun) ============ -->
+      <section
+        id="projects"
+        class="section-pad"
+        style="background: var(--bg-soft)"
+      >
+        <div class="max-w-6xl mx-auto px-6">
+          <div class="reveal">
+            <p class="eyebrow">projects</p>
+            <h2 class="font-display font-semibold text-4xl mt-3">
+              Featured Projects
+            </h2>
+          </div>
+
+          <!-- ---- 2026 ---- -->
+          <div class="year-divider reveal">
+            <span class="year-num" style="color: var(--accent-2)">2026</span>
+            <span class="year-line"></span>
+          </div>
+          <div class="grid md:grid-cols-2 gap-6">
+            <article class="project-card reveal">
+              <div
+                class="project-tag-bar"
+                style="
+                  background: linear-gradient(
+                    90deg,
+                    var(--blue-600),
+                    var(--lilac)
+                  );
+                "
+              ></div>
+              <h3 class="font-display font-semibold text-xl mb-2">
+                Bank Sampah
+              </h3>
+              <p class="text-sm mb-4" style="color: var(--ink-soft)">
+                A web-based digital waste bank platform for managing customer
+                waste deposits and savings. Converts sorted waste deposits into
+                trackable digital savings balances, and includes a collector
+                (pengepul) module for managing bulk waste sales to third-party
+                buyers.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span class="tech-tag">Laravel</span
+                ><span class="tech-tag">Vue.js</span
+                ><span class="tech-tag">MySQL</span
+                ><span class="tech-tag">Docker</span>
+              </div>
+              <div class="flex gap-4 text-sm font-semibold">
+                <a href="#" style="color: var(--accent-2)">Live Demo ↗</a>
+                <a href="#" style="color: var(--ink-soft)">Source Code ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- ---- 2025 ---- -->
+          <div class="year-divider reveal">
+            <span class="year-num" style="color: var(--accent-2)">2025</span>
+            <span class="year-line"></span>
+          </div>
+          <div class="grid md:grid-cols-2 gap-6">
+            <article class="project-card reveal">
+              <div
+                class="project-tag-bar"
+                style="
+                  background: linear-gradient(
+                    90deg,
+                    var(--indigo-700),
+                    var(--blue-600)
+                  );
+                "
+              ></div>
+              <h3 class="font-display font-semibold text-xl mb-2">
+                Zenith — Electronic E-commerce
+              </h3>
+              <p class="text-sm mb-4" style="color: var(--ink-soft)">
+                An e-commerce platform for electronics and computer components,
+                featuring a PC-building tool for selecting compatible spare
+                parts to assemble a custom build. Integrated with Midtrans for
+                secure online payments.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span class="tech-tag">Laravel</span
+                ><span class="tech-tag">Vue.js</span
+                ><span class="tech-tag">MySQL</span
+                ><span class="tech-tag">Midtrans</span
+                ><span class="tech-tag">Tailwind CSS</span>
+              </div>
+              <div class="flex gap-4 text-sm font-semibold">
+                <a href="#" style="color: var(--ink-soft)">Source Code ↗</a>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div
+                class="project-tag-bar"
+                style="
+                  background: linear-gradient(
+                    90deg,
+                    var(--indigo-700),
+                    var(--blue-600)
+                  );
+                "
+              ></div>
+              <h3 class="font-display font-semibold text-xl mb-2">
+                Nirita Transport
+              </h3>
+              <p class="text-sm mb-4" style="color: var(--ink-soft)">
+                A company profile website for a car rental business, featuring
+                direct booking via WhatsApp integration, a rental cost
+                calculator, and an admin dashboard for fleet management.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span class="tech-tag">Laravel</span
+                ><span class="tech-tag">Vue.js</span
+                ><span class="tech-tag">MySQL</span
+                ><span class="tech-tag">Whatsapp API</span>
+              </div>
+              <div class="flex gap-4 text-sm font-semibold">
+                <a href="#" style="color: var(--ink-soft)">Source Code ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- ---- 2024 ---- -->
+          <div class="year-divider reveal">
+            <span class="year-num" style="color: var(--accent-2)">2024</span>
+            <span class="year-line"></span>
+          </div>
+          <div class="grid md:grid-cols-2 gap-6">
+            <article class="project-card reveal">
+              <div
+                class="project-tag-bar"
+                style="
+                  background: linear-gradient(
+                    90deg,
+                    var(--lilac),
+                    var(--blue-600)
+                  );
+                "
+              ></div>
+              <h3 class="font-display font-semibold text-xl mb-2">Evently</h3>
+              <p class="text-sm mb-4" style="color: var(--ink-soft)">
+                An event ticketing platform for browsing, searching, and
+                purchasing event tickets, with manual payment verification via
+                bank transfer proof upload and an admin dashboard for managing
+                events, banners, and sales statistics.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span class="tech-tag">PHP</span
+                ><span class="tech-tag">Javascript</span
+                ><span class="tech-tag">CSS</span
+                ><span class="tech-tag">MySQL</span>
+              </div>
+              <div class="flex gap-4 text-sm font-semibold">
+                <a href="#" style="color: var(--accent-2)">Live Demo ↗</a>
+                <a href="#" style="color: var(--ink-soft)">Source Code ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PENGALAMAN (dikelompokkan per tahun) ============ -->
+      <section id="pengalaman" class="section-pad">
+        <div class="max-w-6xl mx-auto px-6">
+          <div class="reveal mb-2">
+            <p class="eyebrow">journey</p>
+            <h2 class="font-display font-semibold text-4xl mt-3">My Journey</h2>
+          </div>
+
+          <!-- ---- 2026 ---- -->
+          <div class="year-divider reveal">
+            <span class="year-num" style="color: var(--accent-2)">2026</span>
+            <span class="year-line"></span>
+          </div>
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <h3 class="font-display font-semibold text-lg">
+                Project Manager — BIPTEK (Internship)
+              </h3>
+              <p class="font-mono text-xs mb-2" style="color: var(--ink-faint)">
+                Feb — Jul 2026
+              </p>
+              <ul
+                class="list-disc list-inside text-sm space-y-1"
+                style="color: var(--ink-soft)"
+              >
+                <li>
+                  Led the planning and execution of a Bank Sampah web
+                  application development project.
+                </li>
+                <li>
+                  Managed project scope, requirements, and communication between
+                  stakeholders and the development team.
+                </li>
+                <li>
+                  Planned project timelines and tracked task progress using Jira
+                  to ensure milestones were achieved.
+                </li>
+                <li>
+                  Facilitated team collaboration and monitored progress
+                  throughout the software development process.
+                </li>
+              </ul>
+            </div>
+            <div class="timeline-item">
+              <h3 class="font-display font-semibold text-lg">
+                Teaching Assistant, Web Programming — Universitas Sebelas Maret
+              </h3>
+              <p class="font-mono text-xs mb-2" style="color: var(--ink-faint)">
+                Feb — Jul 2026
+              </p>
+              <ul
+                class="list-disc list-inside text-sm space-y-1"
+                style="color: var(--ink-soft)"
+              >
+                <li>
+                  Assisted students during practical sessions on HTML, CSS, PHP,
+                  and web development fundamentals.
+                </li>
+                <li>
+                  Reviewed and evaluated student assignments against course
+                  requirements and coding standards.
+                </li>
+                <li>
+                  Provided feedback and technical guidance to help students
+                  improve their web programming skills.
+                </li>
+              </ul>
+            </div>
+            <div class="timeline-item">
+              <h3 class="font-display font-semibold text-lg">
+                Head of Networking Department — E-Mailkomp
+              </h3>
+              <p class="font-mono text-xs mb-2" style="color: var(--ink-faint)">
+                Feb 2026 — Present
+              </p>
+              <ul
+                class="list-disc list-inside text-sm space-y-1"
+                style="color: var(--ink-soft)"
+              >
+                <li>
+                  Led the Public Relations and Social Affairs divisions,
+                  overseeing program planning and team coordination.
+                </li>
+                <li>
+                  Built external partnerships through study visits, delegations,
+                  and inter-organization collaborations.
+                </li>
+                <li>
+                  Supervised community engagement programs, coordinating members
+                  and external partners.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- ---- 2025 ---- -->
+          <div class="year-divider reveal">
+            <span class="year-num" style="color: var(--accent-2)">2025</span>
+            <span class="year-line"></span>
+          </div>
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <h3 class="font-display font-semibold text-lg">
+                Teaching Assistant, Basic Programming — Universitas Sebelas
+                Maret
+              </h3>
+              <p class="font-mono text-xs mb-2" style="color: var(--ink-faint)">
+                Aug — Dec 2025
+              </p>
+              <ul
+                class="list-disc list-inside text-sm space-y-1"
+                style="color: var(--ink-soft)"
+              >
+                <li>
+                  Assisted students during practical sessions on fundamental
+                  programming concepts, including variables, control structures,
+                  functions, and arrays.
+                </li>
+                <li>
+                  Guided students in debugging code and improving programming
+                  logic.
+                </li>
+                <li>
+                  Evaluated programming assignments and provided technical
+                  support during practical sessions.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ KONTAK ============ -->
+      <section
+        id="kontak"
+        class="section-pad relative overflow-hidden"
+        style="background: var(--indigo-700); color: #fff"
+      >
+        <div
+          class="confetti-dot"
+          style="
+            width: 14px;
+            height: 14px;
+            background: var(--pink-pastel);
+            top: 15%;
+            left: 10%;
+          "
+        ></div>
+        <div
+          class="confetti-dot"
+          style="
+            width: 8px;
+            height: 8px;
+            background: var(--cream);
+            top: 30%;
+            right: 15%;
+          "
+        ></div>
+        <div
+          class="confetti-dot"
+          style="
+            width: 16px;
+            height: 16px;
+            background: var(--blue-600);
+            bottom: 20%;
+            left: 20%;
+            opacity: 0.7;
+          "
+        ></div>
+        <div
+          class="confetti-dot"
+          style="
+            width: 10px;
+            height: 10px;
+            background: var(--lilac);
+            bottom: 15%;
+            right: 10%;
+            opacity: 0.7;
+          "
+        ></div>
+
+        <div class="max-w-3xl mx-auto px-6 text-center relative z-10 reveal">
+          <p
+            class="eyebrow"
+            style="justify-content: center; color: var(--pink-pastel)"
+          >
+            contact
+          </p>
+          <h2 class="font-display font-semibold text-4xl md:text-5xl mt-3 mb-4">
+            Let's connect &amp; Collaborate!
+          </h2>
+          <p class="mb-8 opacity-80">
+            Have an interesting project in mind or just want to say hi? My inbox
+            is always open.
+          </p>
+          <a
+            href="mailto:Amanda.Namira@email.com"
+            class="btn btn-primary text-lg"
+            >Amandaamira112233@gmail.com ↗</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer
+      class="relative overflow-hidden"
+      style="background: var(--navy-950); color: var(--ink)"
+    >
+      <div
+        class="max-w-6xl mx-auto px-6 py-8 relative z-10 flex flex-col md:flex-row items-center justify-between gap-4 border-t"
+        style="border-color: var(--surface-border)"
+      >
+        <p class="font-mono text-sm" style="color: var(--ink-faint)">
+          &copy; <span id="year"></span> Amanda Namira.
+        </p>
+        <div class="flex items-center gap-5 text-sm font-semibold">
+          <a
+            href="mailto:Amandaamira112233@gmail.com"
+            class="hover:opacity-70"
+            style="color: var(--ink-soft)"
+            >Email</a
+          >
+          <a href="https://www.linkedin.com/in/amandanamira/" class="hover:opacity-70" style="color: var(--ink-soft)"
+            >LinkedIn</a
+          >
+          <a href="https://github.com/amandanmira" class="hover:opacity-70" style="color: var(--ink-soft)"
+            >GitHub</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
